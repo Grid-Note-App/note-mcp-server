@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: mcp-sync-server
+  ai:
+    mcp:
+      server:
+        name: notes-mcp-server
+        version: 1.0.0
+        type: SYNC
+        protocol: streamable
+env:
+  url:
+    notes-service: http://notes-service:8080
